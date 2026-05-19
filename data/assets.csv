@@ -1,0 +1,6 @@
+asset_id,asset_name,ip_address,os,asset_type,asset_value
+A1,Web Server,192.168.1.10,Linux,Server,High
+A2,Application Server,192.168.1.20,Linux,Server,Medium
+A3,Database Server,192.168.1.30,Linux,Server,High
+A4,Admin PC,192.168.1.40,Windows,Workstation,Very High
+A5,Domain Controller,192.168.1.50,Windows Server,Server,Critical

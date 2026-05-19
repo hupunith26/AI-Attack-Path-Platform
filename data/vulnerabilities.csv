@@ -1,0 +1,7 @@
+vuln_id,asset_id,port,service,vulnerability,cvss,access_type
+V1,A1,80,HTTP,Outdated Web Server Software,6.5,Remote
+V2,A1,22,SSH,Weak SSH Credentials,7.5,Remote
+V3,A2,8080,Tomcat,Default Credentials Enabled,8.0,Internal
+V4,A3,3306,MySQL,No Network Segmentation,6.8,Internal
+V5,A4,445,SMB,Unpatched SMB Vulnerability,8.5,Internal
+V6,A5,389,LDAP,Excessive Privileges Misconfiguration,9.0,Internal

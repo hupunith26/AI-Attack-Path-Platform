@@ -1,0 +1,10 @@
+* {
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #0b1220, #05070d);
+  color: #e5e7eb;
+}
